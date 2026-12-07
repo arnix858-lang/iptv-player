@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+*/build/
+gradle-8.5/
+gradle-8.5-bin.zip
+gradle-lib/
+native-lib/
+native-platform.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android
+*.apk
+*.ap_
+*.aab
+*.keystore
+*.jks
+
+# Local config
+local.properties
